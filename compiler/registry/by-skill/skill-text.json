@@ -1,0 +1,83 @@
+{
+  "skill": "skill-text",
+  "elements": {
+    "st.write": {
+      "fsdLayer": "widgets",
+      "template": "templates/text/Write.tsx",
+      "reactTarget": "Polymorphic renderer (ReactMarkdown/TanStack Table/Visx by arg type)",
+      "category": "text",
+      "tags": ["polymorphic", "auto-dispatch"]
+    },
+    "st.title": {
+      "fsdLayer": "widgets",
+      "template": "templates/text/Title.tsx",
+      "reactTarget": "NextUI Heading h1",
+      "category": "text",
+      "tags": ["heading", "h1"]
+    },
+    "st.header": {
+      "fsdLayer": "widgets",
+      "template": "templates/text/Header.tsx",
+      "reactTarget": "NextUI Heading h2",
+      "category": "text",
+      "tags": ["heading", "h2"]
+    },
+    "st.subheader": {
+      "fsdLayer": "widgets",
+      "template": "templates/text/Subheader.tsx",
+      "reactTarget": "NextUI Heading h3",
+      "category": "text",
+      "tags": ["heading", "h3"]
+    },
+    "st.markdown": {
+      "fsdLayer": "widgets",
+      "template": "templates/text/Markdown.tsx",
+      "reactTarget": "ReactMarkdown + remark-gfm",
+      "category": "text",
+      "tags": ["markdown", "rich-text"]
+    },
+    "st.badge": {
+      "fsdLayer": "widgets",
+      "template": "templates/text/Badge.tsx",
+      "reactTarget": "NextUI Chip",
+      "category": "text",
+      "tags": ["badge", "pill", "label"]
+    },
+    "st.caption": {
+      "fsdLayer": "widgets",
+      "template": "templates/text/Caption.tsx",
+      "reactTarget": "p.text-sm.text-default-400",
+      "category": "text",
+      "tags": ["caption", "muted"]
+    },
+    "st.code": {
+      "fsdLayer": "widgets",
+      "template": "templates/text/CodeBlock.tsx",
+      "reactTarget": "react-syntax-highlighter (Prism)",
+      "category": "text",
+      "tags": ["code", "syntax-highlight"]
+    },
+    "st.latex": {
+      "fsdLayer": "widgets",
+      "template": "templates/text/Latex.tsx",
+      "reactTarget": "react-katex",
+      "category": "text",
+      "tags": ["math", "latex"]
+    },
+    "st.text": {
+      "fsdLayer": "widgets",
+      "template": "templates/text/MonoText.tsx",
+      "reactTarget": "pre.font-mono",
+      "category": "text",
+      "tags": ["monospace", "preformatted"]
+    },
+    "st.divider": {
+      "fsdLayer": "widgets",
+      "template": "templates/text/Divider.tsx",
+      "reactTarget": "NextUI Divider",
+      "category": "text",
+      "tags": ["divider", "separator"]
+    }
+  },
+  "sharedContext": {}
+}

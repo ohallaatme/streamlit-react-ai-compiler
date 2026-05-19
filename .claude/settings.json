@@ -1,0 +1,76 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node compiler/orchestrator/trigger.js --file \"$TOOL_INPUT_FILE_PATH\"",
+            "condition": "streamlit/*.py"
+          },
+          {
+            "type": "command",
+            "command": "node compiler/orchestrator/trigger-analyzer.js",
+            "condition": "compiler/orchestrator/data-model-assessment.json"
+          },
+          {
+            "type": "command",
+            "command": "node compiler/orchestrator/trigger-planner.js",
+            "condition": "compiler/orchestrator/conversion-manifest.json"
+          },
+          {
+            "type": "command",
+            "command": "node compiler/orchestrator/trigger-converters.js",
+            "condition": "compiler/orchestrator/build-plan.json"
+          },
+          {
+            "type": "command",
+            "command": "node compiler/orchestrator/check-all-complete.js",
+            "condition": "compiler/orchestrator/signals/*.done"
+          },
+          {
+            "type": "command",
+            "command": "node compiler/orchestrator/trigger-validator.js",
+            "condition": "compiler/orchestrator/composer.done"
+          },
+          {
+            "type": "command",
+            "command": "node compiler/orchestrator/generate-docs.js",
+            "condition": "compiler/registry/by-element.json"
+          },
+          {
+            "type": "command",
+            "command": "npx tsc --noEmit \"$TOOL_INPUT_FILE_PATH\" 2>&1 | node compiler/orchestrator/report-ts-error.js",
+            "condition": "react-app/src/**/*.tsx"
+          }
+        ]
+      }
+    ]
+  },
+  "mcpServers": {
+    "snowflake": {
+      "command": "node",
+      "args": ["compiler/mcp/snowflake-server.js"],
+      "env": {
+        "SNOWFLAKE_ACCOUNT": "${SNOWFLAKE_ACCOUNT}",
+        "SNOWFLAKE_USER": "${SNOWFLAKE_USER}",
+        "SNOWFLAKE_PASSWORD": "${SNOWFLAKE_PASSWORD}",
+        "SNOWFLAKE_WAREHOUSE": "${SNOWFLAKE_WAREHOUSE}",
+        "SNOWFLAKE_DATABASE": "${SNOWFLAKE_DATABASE}",
+        "SNOWFLAKE_SCHEMA": "${SNOWFLAKE_SCHEMA}"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."]
+    },
+    "gemini-reviewer": {
+      "command": "node",
+      "args": ["compiler/mcp/gemini-reviewer.js"],
+      "env": {
+        "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+      }
+    }
+  }
+}

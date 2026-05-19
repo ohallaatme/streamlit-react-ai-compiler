@@ -1,0 +1,59 @@
+{
+  "skill": "skill-state",
+  "elements": {
+    "st.fragment": {
+      "fsdLayer": "features",
+      "template": null,
+      "reactTarget": "React component boundary / React.memo isolation",
+      "category": "state",
+      "tags": ["state", "component-boundary", "re-render"]
+    },
+    "st.rerun": {
+      "fsdLayer": "features",
+      "template": null,
+      "reactTarget": "queryClient.invalidateQueries() + optional Zustand reset",
+      "category": "state",
+      "tags": ["state", "refresh", "invalidate"]
+    },
+    "st.stop": {
+      "fsdLayer": "features",
+      "template": null,
+      "reactTarget": "Conditional early return (if !condition return null)",
+      "category": "state",
+      "tags": ["state", "conditional", "guard"]
+    },
+    "st.session_state": {
+      "fsdLayer": "shared",
+      "template": "templates/state/SessionStore.ts",
+      "reactTarget": "Zustand store slice (persist middleware optional)",
+      "category": "state",
+      "tags": ["state", "zustand", "global", "persist"]
+    },
+    "st.cache_data": {
+      "fsdLayer": "shared",
+      "template": "templates/state/CacheData.ts",
+      "reactTarget": "TanStack Query (queryKey + queryFn + staleTime)",
+      "category": "state",
+      "tags": ["state", "cache", "tanstack-query", "server"]
+    },
+    "st.cache_resource": {
+      "fsdLayer": "shared",
+      "template": "templates/state/CacheResource.ts",
+      "reactTarget": "Module-level singleton or Zustand non-serializable store",
+      "category": "state",
+      "tags": ["state", "singleton", "resource"]
+    },
+    "st.query_params": {
+      "fsdLayer": "features",
+      "template": "templates/state/QueryParams.ts",
+      "reactTarget": "nuqs useQueryState (URL search param sync)",
+      "category": "state",
+      "tags": ["state", "url", "nuqs", "shareable"]
+    }
+  },
+  "sharedContext": {
+    "zustand_slice": "each session_state key → named slice in dashboardStore.ts",
+    "tanstack_cache": "cache_data TTL → staleTime in ms, cache_resource → gcTime: Infinity",
+    "nuqs": "query_params keys → useQueryState(key, parseAs*) from nuqs"
+  }
+}

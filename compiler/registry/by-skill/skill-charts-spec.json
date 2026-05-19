@@ -1,0 +1,42 @@
+{
+  "skill": "skill-charts-spec",
+  "elements": {
+    "st.altair_chart": {
+      "fsdLayer": "widgets",
+      "template": null,
+      "reactTarget": "Parser → ChartIntent → routed to target skill",
+      "category": "chart",
+      "tags": ["spec", "vega-lite", "router"]
+    },
+    "st.vega_lite_chart": {
+      "fsdLayer": "widgets",
+      "template": null,
+      "reactTarget": "Parser → ChartIntent → routed to target skill",
+      "category": "chart",
+      "tags": ["spec", "vega-lite", "router"]
+    },
+    "st.plotly_chart": {
+      "fsdLayer": "widgets",
+      "template": null,
+      "reactTarget": "Parser → ChartIntent → routed to target skill",
+      "category": "chart",
+      "tags": ["spec", "plotly", "router"]
+    },
+    "st.pyplot": {
+      "fsdLayer": "widgets",
+      "template": null,
+      "reactTarget": "AST analysis → ChartIntent → routed to target skill",
+      "category": "chart",
+      "tags": ["spec", "matplotlib", "router"]
+    }
+  },
+  "sharedContext": {
+    "parses": [
+      "Vega-Lite JSON (altair/vega_lite)",
+      "Plotly figure dict",
+      "matplotlib AST"
+    ],
+    "output": "ChartIntent {type, xField, yField, colorField, dataShape, confidence}",
+    "routing": "ChartIntent.type → skill-charts-xy|bar|scatter|radial|geo|network"
+  }
+}

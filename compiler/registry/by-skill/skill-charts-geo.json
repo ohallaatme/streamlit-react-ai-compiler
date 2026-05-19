@@ -1,0 +1,24 @@
+{
+  "skill": "skill-charts-geo",
+  "elements": {
+    "st.map": {
+      "fsdLayer": "widgets",
+      "template": "templates/charts/PointMap.tsx",
+      "reactTarget": "react-map-gl (MapLibre GL) ScatterplotLayer",
+      "category": "chart",
+      "tags": ["geo", "lat-lon", "point-map", "maplibre"]
+    },
+    "st.pydeck_chart": {
+      "fsdLayer": "widgets",
+      "template": "templates/charts/DeckGLMap.tsx",
+      "reactTarget": "deck.gl + react-map-gl (advanced layers)",
+      "category": "chart",
+      "tags": ["geo", "deck.gl", "3d", "layers"]
+    }
+  },
+  "sharedContext": {
+    "libraries": ["react-map-gl (MapLibre)", "deck.gl"],
+    "pointMap": "st.map → ScatterplotLayer on MapLibre base",
+    "advancedLayers": "st.pydeck_chart → parse PyDeck layer config → deck.gl Layer components"
+  }
+}

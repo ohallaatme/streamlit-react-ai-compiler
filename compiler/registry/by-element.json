@@ -1,0 +1,770 @@
+{
+  "st.write": {
+    "skill": "skill-text",
+    "fsdLayer": "widgets",
+    "template": "templates/text/Write.tsx",
+    "reactTarget": "Polymorphic renderer (ReactMarkdown/TanStack Table/Visx by arg type)",
+    "category": "text",
+    "tags": ["polymorphic", "auto-dispatch"]
+  },
+  "st.write_stream": {
+    "skill": "skill-chat",
+    "fsdLayer": "widgets",
+    "template": "templates/chat/WriteStream.tsx",
+    "reactTarget": "EventSource + ReadableStream + React Suspense",
+    "category": "chat",
+    "tags": ["streaming", "chat"]
+  },
+  "st.title": {
+    "skill": "skill-text",
+    "fsdLayer": "widgets",
+    "template": "templates/text/Title.tsx",
+    "reactTarget": "NextUI Heading h1",
+    "category": "text",
+    "tags": ["heading", "h1"]
+  },
+  "st.header": {
+    "skill": "skill-text",
+    "fsdLayer": "widgets",
+    "template": "templates/text/Header.tsx",
+    "reactTarget": "NextUI Heading h2",
+    "category": "text",
+    "tags": ["heading", "h2"]
+  },
+  "st.subheader": {
+    "skill": "skill-text",
+    "fsdLayer": "widgets",
+    "template": "templates/text/Subheader.tsx",
+    "reactTarget": "NextUI Heading h3",
+    "category": "text",
+    "tags": ["heading", "h3"]
+  },
+  "st.markdown": {
+    "skill": "skill-text",
+    "fsdLayer": "widgets",
+    "template": "templates/text/Markdown.tsx",
+    "reactTarget": "ReactMarkdown + remark-gfm",
+    "category": "text",
+    "tags": ["markdown", "rich-text"]
+  },
+  "st.badge": {
+    "skill": "skill-text",
+    "fsdLayer": "widgets",
+    "template": "templates/text/Badge.tsx",
+    "reactTarget": "NextUI Chip",
+    "category": "text",
+    "tags": ["badge", "pill", "label"]
+  },
+  "st.caption": {
+    "skill": "skill-text",
+    "fsdLayer": "widgets",
+    "template": "templates/text/Caption.tsx",
+    "reactTarget": "p.text-sm.text-default-400",
+    "category": "text",
+    "tags": ["caption", "muted"]
+  },
+  "st.code": {
+    "skill": "skill-text",
+    "fsdLayer": "widgets",
+    "template": "templates/text/CodeBlock.tsx",
+    "reactTarget": "react-syntax-highlighter (Prism)",
+    "category": "text",
+    "tags": ["code", "syntax-highlight"]
+  },
+  "st.latex": {
+    "skill": "skill-text",
+    "fsdLayer": "widgets",
+    "template": "templates/text/Latex.tsx",
+    "reactTarget": "react-katex",
+    "category": "text",
+    "tags": ["math", "latex"]
+  },
+  "st.text": {
+    "skill": "skill-text",
+    "fsdLayer": "widgets",
+    "template": "templates/text/MonoText.tsx",
+    "reactTarget": "pre.font-mono",
+    "category": "text",
+    "tags": ["monospace", "preformatted"]
+  },
+  "st.divider": {
+    "skill": "skill-text",
+    "fsdLayer": "widgets",
+    "template": "templates/text/Divider.tsx",
+    "reactTarget": "NextUI Divider",
+    "category": "text",
+    "tags": ["divider", "separator"]
+  },
+  "st.dataframe": {
+    "skill": "skill-data",
+    "fsdLayer": "widgets",
+    "template": "templates/data/Dataframe.tsx",
+    "reactTarget": "TanStack Table + TanStack Virtual (read-only)",
+    "category": "data",
+    "tags": ["table", "virtual-scroll", "sortable", "filterable", "snowflake-data"]
+  },
+  "st.data_editor": {
+    "skill": "skill-data",
+    "fsdLayer": "widgets",
+    "template": "templates/data/DataEditor.tsx",
+    "reactTarget": "TanStack Table (editable cells + controlled state)",
+    "category": "data",
+    "tags": ["table", "editable", "mutation"]
+  },
+  "st.column_config": {
+    "skill": "skill-data",
+    "fsdLayer": "widgets",
+    "template": null,
+    "reactTarget": "compiler-only: TanStack column def options",
+    "category": "data",
+    "tags": ["compiler-config"]
+  },
+  "st.table": {
+    "skill": "skill-data",
+    "fsdLayer": "widgets",
+    "template": "templates/data/StaticTable.tsx",
+    "reactTarget": "TanStack Table (static, no sort/filter)",
+    "category": "data",
+    "tags": ["table", "static"]
+  },
+  "st.metric": {
+    "skill": "skill-data",
+    "fsdLayer": "widgets",
+    "template": "templates/data/MetricCard.tsx",
+    "reactTarget": "Custom KPI card + Framer Motion count-up",
+    "category": "data",
+    "tags": ["metric", "kpi", "delta"]
+  },
+  "st.json": {
+    "skill": "skill-data",
+    "fsdLayer": "widgets",
+    "template": "templates/data/JsonView.tsx",
+    "reactTarget": "react-json-view (collapsible tree)",
+    "category": "data",
+    "tags": ["json", "tree-view"]
+  },
+  "st.line_chart": {
+    "skill": "skill-charts-xy",
+    "fsdLayer": "widgets",
+    "template": "templates/charts/LineChart.tsx",
+    "reactTarget": "@visx/xychart LineSeries",
+    "category": "chart",
+    "tags": ["cartesian", "continuous-x", "continuous-y", "multi-series", "visx"]
+  },
+  "st.area_chart": {
+    "skill": "skill-charts-xy",
+    "fsdLayer": "widgets",
+    "template": "templates/charts/AreaChart.tsx",
+    "reactTarget": "@visx/xychart AreaSeries",
+    "category": "chart",
+    "tags": ["cartesian", "continuous-x", "continuous-y", "gradient-fill", "visx"]
+  },
+  "st.bar_chart": {
+    "skill": "skill-charts-bar",
+    "fsdLayer": "widgets",
+    "template": "templates/charts/BarChart.tsx",
+    "reactTarget": "@visx/xychart BarSeries / BarGroup / BarStack",
+    "category": "chart",
+    "tags": ["cartesian", "categorical-x", "grouped", "stacked", "horizontal", "visx"]
+  },
+  "st.scatter_chart": {
+    "skill": "skill-charts-scatter",
+    "fsdLayer": "widgets",
+    "template": "templates/charts/ScatterPlot.tsx",
+    "reactTarget": "@visx/xychart GlyphSeries",
+    "category": "chart",
+    "tags": ["cartesian", "continuous-x", "continuous-y", "point-size", "visx"]
+  },
+  "st.map": {
+    "skill": "skill-charts-geo",
+    "fsdLayer": "widgets",
+    "template": "templates/charts/PointMap.tsx",
+    "reactTarget": "react-map-gl (MapLibre GL) ScatterplotLayer",
+    "category": "chart",
+    "tags": ["geo", "lat-lon", "point-map", "maplibre"]
+  },
+  "st.pydeck_chart": {
+    "skill": "skill-charts-geo",
+    "fsdLayer": "widgets",
+    "template": "templates/charts/DeckGLMap.tsx",
+    "reactTarget": "deck.gl + react-map-gl (advanced layers)",
+    "category": "chart",
+    "tags": ["geo", "deck.gl", "3d", "layers"]
+  },
+  "st.altair_chart": {
+    "skill": "skill-charts-spec",
+    "fsdLayer": "widgets",
+    "template": null,
+    "reactTarget": "Parser → ChartIntent → routed to target skill",
+    "category": "chart",
+    "tags": ["spec", "vega-lite", "router"]
+  },
+  "st.vega_lite_chart": {
+    "skill": "skill-charts-spec",
+    "fsdLayer": "widgets",
+    "template": null,
+    "reactTarget": "Parser → ChartIntent → routed to target skill",
+    "category": "chart",
+    "tags": ["spec", "vega-lite", "router"]
+  },
+  "st.plotly_chart": {
+    "skill": "skill-charts-spec",
+    "fsdLayer": "widgets",
+    "template": null,
+    "reactTarget": "Parser → ChartIntent → routed to target skill",
+    "category": "chart",
+    "tags": ["spec", "plotly", "router"]
+  },
+  "st.pyplot": {
+    "skill": "skill-charts-spec",
+    "fsdLayer": "widgets",
+    "template": null,
+    "reactTarget": "AST analysis → ChartIntent → routed to target skill",
+    "category": "chart",
+    "tags": ["spec", "matplotlib", "router"]
+  },
+  "st.graphviz_chart": {
+    "skill": "skill-charts-network",
+    "fsdLayer": "widgets",
+    "template": "templates/charts/NetworkGraph.tsx",
+    "reactTarget": "react-flow (DAG/graph layout)",
+    "category": "chart",
+    "tags": ["network", "dag", "graph", "react-flow"]
+  },
+  "st.button": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/Button.tsx",
+    "reactTarget": "NextUI Button",
+    "category": "widget",
+    "tags": ["form", "action", "click"]
+  },
+  "st.link_button": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/LinkButton.tsx",
+    "reactTarget": "NextUI Button as anchor / TanStack Router Link",
+    "category": "widget",
+    "tags": ["form", "navigation", "link"]
+  },
+  "st.download_button": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/DownloadButton.tsx",
+    "reactTarget": "NextUI Button + Blob download handler",
+    "category": "widget",
+    "tags": ["form", "download", "blob"]
+  },
+  "st.form_submit_button": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/FormSubmitButton.tsx",
+    "reactTarget": "React Hook Form Button[type=submit]",
+    "category": "widget",
+    "tags": ["form", "submit", "rhf"]
+  },
+  "st.menu_button": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/MenuButton.tsx",
+    "reactTarget": "NextUI Dropdown + Button trigger",
+    "category": "widget",
+    "tags": ["form", "dropdown", "menu"]
+  },
+  "st.checkbox": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/Checkbox.tsx",
+    "reactTarget": "NextUI Checkbox + React Hook Form",
+    "category": "widget",
+    "tags": ["form", "boolean", "controlled", "rhf"]
+  },
+  "st.toggle": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/Toggle.tsx",
+    "reactTarget": "NextUI Switch + React Hook Form",
+    "category": "widget",
+    "tags": ["form", "boolean", "controlled", "rhf"]
+  },
+  "st.radio": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/RadioGroup.tsx",
+    "reactTarget": "NextUI RadioGroup + React Hook Form + React Aria",
+    "category": "widget",
+    "tags": ["form", "single-select", "controlled", "rhf", "a11y"]
+  },
+  "st.selectbox": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/SelectBox.tsx",
+    "reactTarget": "NextUI Select (single) + React Hook Form",
+    "category": "widget",
+    "tags": ["form", "single-select", "dropdown", "rhf"]
+  },
+  "st.multiselect": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/MultiSelect.tsx",
+    "reactTarget": "NextUI Select (multiple) + React Hook Form",
+    "category": "widget",
+    "tags": ["form", "multi-select", "chips", "rhf"]
+  },
+  "st.pills": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/Pills.tsx",
+    "reactTarget": "NextUI ButtonGroup (toggle) multi-select",
+    "category": "widget",
+    "tags": ["form", "multi-select", "pills", "toggle"]
+  },
+  "st.segmented_control": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/SegmentedControl.tsx",
+    "reactTarget": "NextUI Tabs as button-group control",
+    "category": "widget",
+    "tags": ["form", "single-select", "segmented", "tabs"]
+  },
+  "st.feedback": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/FeedbackRating.tsx",
+    "reactTarget": "Custom star/thumbs rating + React Hook Form",
+    "category": "widget",
+    "tags": ["form", "rating", "stars"]
+  },
+  "st.slider": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/Slider.tsx",
+    "reactTarget": "NextUI Slider + React Hook Form",
+    "category": "widget",
+    "tags": ["form", "range", "continuous", "rhf"]
+  },
+  "st.select_slider": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/SelectSlider.tsx",
+    "reactTarget": "NextUI Slider (discrete steps) + React Hook Form",
+    "category": "widget",
+    "tags": ["form", "range", "discrete", "categorical", "rhf"]
+  },
+  "st.text_input": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/TextInput.tsx",
+    "reactTarget": "NextUI Input + React Hook Form + Zod string",
+    "category": "widget",
+    "tags": ["form", "text", "controlled", "rhf", "zod"]
+  },
+  "st.number_input": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/NumberInput.tsx",
+    "reactTarget": "NextUI Input[type=number] + React Hook Form + Zod number",
+    "category": "widget",
+    "tags": ["form", "number", "controlled", "rhf", "zod"]
+  },
+  "st.text_area": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/TextArea.tsx",
+    "reactTarget": "NextUI Textarea + React Hook Form",
+    "category": "widget",
+    "tags": ["form", "multiline", "controlled", "rhf"]
+  },
+  "st.date_input": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/DatePicker.tsx",
+    "reactTarget": "React Aria DatePicker + React Hook Form",
+    "category": "widget",
+    "tags": ["form", "date", "calendar", "rhf", "a11y"]
+  },
+  "st.datetime_input": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/DateTimePicker.tsx",
+    "reactTarget": "React Aria DatePicker + TimeField + React Hook Form",
+    "category": "widget",
+    "tags": ["form", "datetime", "rhf", "a11y"]
+  },
+  "st.time_input": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/TimePicker.tsx",
+    "reactTarget": "React Aria TimeField + React Hook Form",
+    "category": "widget",
+    "tags": ["form", "time", "rhf", "a11y"]
+  },
+  "st.color_picker": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/ColorPicker.tsx",
+    "reactTarget": "react-colorful + NextUI Popover + React Hook Form",
+    "category": "widget",
+    "tags": ["form", "color", "hex", "rhf"]
+  },
+  "st.file_uploader": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/FileUploader.tsx",
+    "reactTarget": "React Dropzone + React Hook Form",
+    "category": "widget",
+    "tags": ["form", "file", "drag-drop", "rhf"]
+  },
+  "st.form": {
+    "skill": "skill-widgets",
+    "fsdLayer": "features",
+    "template": "templates/widgets/FormWrapper.tsx",
+    "reactTarget": "React Hook Form FormProvider wrapper",
+    "category": "widget",
+    "tags": ["form", "container", "rhf", "validation"]
+  },
+  "st.image": {
+    "skill": "skill-media",
+    "fsdLayer": "widgets",
+    "template": "templates/media/Image.tsx",
+    "reactTarget": "img with lazy loading + Embla for galleries",
+    "category": "media",
+    "tags": ["media", "image", "lazy", "gallery"]
+  },
+  "st.logo": {
+    "skill": "skill-media",
+    "fsdLayer": "shared",
+    "template": "templates/media/Logo.tsx",
+    "reactTarget": "img in app header slot",
+    "category": "media",
+    "tags": ["media", "logo", "brand"]
+  },
+  "st.audio": {
+    "skill": "skill-media",
+    "fsdLayer": "widgets",
+    "template": "templates/media/Audio.tsx",
+    "reactTarget": "HTML5 audio with controls",
+    "category": "media",
+    "tags": ["media", "audio", "player"]
+  },
+  "st.video": {
+    "skill": "skill-media",
+    "fsdLayer": "widgets",
+    "template": "templates/media/Video.tsx",
+    "reactTarget": "HTML5 video or react-player for URLs",
+    "category": "media",
+    "tags": ["media", "video", "player", "youtube"]
+  },
+  "st.pdf": {
+    "skill": "skill-media",
+    "fsdLayer": "widgets",
+    "template": "templates/media/PdfViewer.tsx",
+    "reactTarget": "react-pdf paginated viewer",
+    "category": "media",
+    "tags": ["media", "pdf", "document"]
+  },
+  "st.columns": {
+    "skill": "skill-layout",
+    "fsdLayer": "widgets",
+    "template": "templates/layout/Columns.tsx",
+    "reactTarget": "CSS Grid / Tailwind grid-cols-N",
+    "category": "layout",
+    "tags": ["layout", "grid", "columns", "responsive"]
+  },
+  "st.tabs": {
+    "skill": "skill-layout",
+    "fsdLayer": "widgets",
+    "template": "templates/layout/Tabs.tsx",
+    "reactTarget": "NextUI Tabs",
+    "category": "layout",
+    "tags": ["layout", "tabs", "navigation"]
+  },
+  "st.expander": {
+    "skill": "skill-layout",
+    "fsdLayer": "widgets",
+    "template": "templates/layout/Expander.tsx",
+    "reactTarget": "NextUI Accordion + AutoAnimate",
+    "category": "layout",
+    "tags": ["layout", "accordion", "collapsible"]
+  },
+  "st.sidebar": {
+    "skill": "skill-layout",
+    "fsdLayer": "widgets",
+    "template": "templates/layout/Sidebar.tsx",
+    "reactTarget": "Fixed sidebar + Zustand open/close state",
+    "category": "layout",
+    "tags": ["layout", "sidebar", "drawer", "responsive"]
+  },
+  "st.container": {
+    "skill": "skill-layout",
+    "fsdLayer": "widgets",
+    "template": "templates/layout/Container.tsx",
+    "reactTarget": "div wrapper with optional NextUI Card",
+    "category": "layout",
+    "tags": ["layout", "container", "card"]
+  },
+  "st.empty": {
+    "skill": "skill-layout",
+    "fsdLayer": "widgets",
+    "template": "templates/layout/Empty.tsx",
+    "reactTarget": "div placeholder + conditional render",
+    "category": "layout",
+    "tags": ["layout", "placeholder", "dynamic"]
+  },
+  "st.popover": {
+    "skill": "skill-layout",
+    "fsdLayer": "widgets",
+    "template": "templates/layout/Popover.tsx",
+    "reactTarget": "NextUI Popover",
+    "category": "layout",
+    "tags": ["layout", "popover", "overlay"]
+  },
+  "st.dialog": {
+    "skill": "skill-layout",
+    "fsdLayer": "widgets",
+    "template": "templates/layout/Dialog.tsx",
+    "reactTarget": "NextUI Modal",
+    "category": "layout",
+    "tags": ["layout", "modal", "dialog", "overlay"]
+  },
+  "st.space": {
+    "skill": "skill-layout",
+    "fsdLayer": "widgets",
+    "template": "templates/layout/Space.tsx",
+    "reactTarget": "div with Tailwind height class",
+    "category": "layout",
+    "tags": ["layout", "spacing", "gap"]
+  },
+  "st.navigation": {
+    "skill": "skill-layout",
+    "fsdLayer": "app",
+    "template": "templates/layout/Navigation.tsx",
+    "reactTarget": "TanStack Router route tree config",
+    "category": "layout",
+    "tags": ["navigation", "router", "multi-page"]
+  },
+  "st.Page": {
+    "skill": "skill-layout",
+    "fsdLayer": "pages",
+    "template": null,
+    "reactTarget": "compiler-only: TanStack Router route definition",
+    "category": "layout",
+    "tags": ["navigation", "route", "compiler-config"]
+  },
+  "st.page_link": {
+    "skill": "skill-layout",
+    "fsdLayer": "widgets",
+    "template": "templates/layout/PageLink.tsx",
+    "reactTarget": "TanStack Router Link component",
+    "category": "layout",
+    "tags": ["navigation", "link", "internal"]
+  },
+  "st.switch_page": {
+    "skill": "skill-layout",
+    "fsdLayer": "features",
+    "template": "templates/layout/SwitchPage.tsx",
+    "reactTarget": "TanStack Router useNavigate hook call",
+    "category": "layout",
+    "tags": ["navigation", "programmatic", "redirect"]
+  },
+  "st.chat_message": {
+    "skill": "skill-chat",
+    "fsdLayer": "widgets",
+    "template": "templates/chat/ChatMessage.tsx",
+    "reactTarget": "Role-based message bubble (user/assistant/avatar)",
+    "category": "chat",
+    "tags": ["chat", "message", "role", "avatar"]
+  },
+  "st.chat_input": {
+    "skill": "skill-chat",
+    "fsdLayer": "features",
+    "template": "templates/chat/ChatInput.tsx",
+    "reactTarget": "Controlled textarea + send button (Enter to submit)",
+    "category": "chat",
+    "tags": ["chat", "input", "streaming"]
+  },
+  "st.status": {
+    "skill": "skill-chat",
+    "fsdLayer": "widgets",
+    "template": "templates/chat/StatusCard.tsx",
+    "reactTarget": "Collapsible streaming status card + spinner",
+    "category": "chat",
+    "tags": ["chat", "streaming", "status", "collapsible"]
+  },
+  "st.progress": {
+    "skill": "skill-status",
+    "fsdLayer": "widgets",
+    "template": "templates/status/Progress.tsx",
+    "reactTarget": "NextUI Progress bar",
+    "category": "status",
+    "tags": ["status", "progress", "loading"]
+  },
+  "st.spinner": {
+    "skill": "skill-status",
+    "fsdLayer": "widgets",
+    "template": "templates/status/Spinner.tsx",
+    "reactTarget": "NextUI Spinner",
+    "category": "status",
+    "tags": ["status", "loading", "async"]
+  },
+  "st.toast": {
+    "skill": "skill-status",
+    "fsdLayer": "features",
+    "template": "templates/status/Toast.tsx",
+    "reactTarget": "Sonner toast()",
+    "category": "status",
+    "tags": ["status", "notification", "transient"]
+  },
+  "st.success": {
+    "skill": "skill-status",
+    "fsdLayer": "features",
+    "template": "templates/status/Success.tsx",
+    "reactTarget": "Sonner toast.success() or NextUI Alert[success]",
+    "category": "status",
+    "tags": ["status", "success", "feedback"]
+  },
+  "st.info": {
+    "skill": "skill-status",
+    "fsdLayer": "features",
+    "template": "templates/status/Info.tsx",
+    "reactTarget": "Sonner toast.info() or NextUI Alert[primary]",
+    "category": "status",
+    "tags": ["status", "info", "feedback"]
+  },
+  "st.warning": {
+    "skill": "skill-status",
+    "fsdLayer": "features",
+    "template": "templates/status/Warning.tsx",
+    "reactTarget": "Sonner toast.warning() or NextUI Alert[warning]",
+    "category": "status",
+    "tags": ["status", "warning", "feedback"]
+  },
+  "st.error": {
+    "skill": "skill-status",
+    "fsdLayer": "features",
+    "template": "templates/status/Error.tsx",
+    "reactTarget": "Sonner toast.error() or NextUI Alert[danger]",
+    "category": "status",
+    "tags": ["status", "error", "feedback"]
+  },
+  "st.exception": {
+    "skill": "skill-status",
+    "fsdLayer": "features",
+    "template": "templates/status/Exception.tsx",
+    "reactTarget": "Formatted error card + React Error Boundary",
+    "category": "status",
+    "tags": ["status", "error", "stack-trace", "debug"]
+  },
+  "st.login": {
+    "skill": "skill-connections",
+    "fsdLayer": "shared",
+    "template": "templates/connections/LoginButton.tsx",
+    "reactTarget": "Snowflake OAuth PKCE redirect + Zustand auth slice",
+    "category": "connection",
+    "tags": ["auth", "oauth", "snowflake"]
+  },
+  "st.logout": {
+    "skill": "skill-connections",
+    "fsdLayer": "shared",
+    "template": "templates/connections/LogoutButton.tsx",
+    "reactTarget": "Clear Zustand auth + redirect",
+    "category": "connection",
+    "tags": ["auth", "session", "clear"]
+  },
+  "st.user": {
+    "skill": "skill-connections",
+    "fsdLayer": "shared",
+    "template": "templates/connections/UserInfo.tsx",
+    "reactTarget": "Zustand auth selector → user display",
+    "category": "connection",
+    "tags": ["auth", "user", "session"]
+  },
+  "st.fragment": {
+    "skill": "skill-state",
+    "fsdLayer": "features",
+    "template": null,
+    "reactTarget": "React component boundary / React.memo isolation",
+    "category": "state",
+    "tags": ["state", "component-boundary", "re-render"]
+  },
+  "st.rerun": {
+    "skill": "skill-state",
+    "fsdLayer": "features",
+    "template": null,
+    "reactTarget": "queryClient.invalidateQueries() + optional Zustand reset",
+    "category": "state",
+    "tags": ["state", "refresh", "invalidate"]
+  },
+  "st.stop": {
+    "skill": "skill-state",
+    "fsdLayer": "features",
+    "template": null,
+    "reactTarget": "Conditional early return (if !condition return null)",
+    "category": "state",
+    "tags": ["state", "conditional", "guard"]
+  },
+  "st.session_state": {
+    "skill": "skill-state",
+    "fsdLayer": "shared",
+    "template": "templates/state/SessionStore.ts",
+    "reactTarget": "Zustand store slice (persist middleware optional)",
+    "category": "state",
+    "tags": ["state", "zustand", "global", "persist"]
+  },
+  "st.cache_data": {
+    "skill": "skill-state",
+    "fsdLayer": "shared",
+    "template": "templates/state/CacheData.ts",
+    "reactTarget": "TanStack Query (queryKey + queryFn + staleTime)",
+    "category": "state",
+    "tags": ["state", "cache", "tanstack-query", "server"]
+  },
+  "st.cache_resource": {
+    "skill": "skill-state",
+    "fsdLayer": "shared",
+    "template": "templates/state/CacheResource.ts",
+    "reactTarget": "Module-level singleton or Zustand non-serializable store",
+    "category": "state",
+    "tags": ["state", "singleton", "resource"]
+  },
+  "st.query_params": {
+    "skill": "skill-state",
+    "fsdLayer": "features",
+    "template": "templates/state/QueryParams.ts",
+    "reactTarget": "nuqs useQueryState (URL search param sync)",
+    "category": "state",
+    "tags": ["state", "url", "nuqs", "shareable"]
+  },
+  "st.connection": {
+    "skill": "skill-connections",
+    "fsdLayer": "shared",
+    "template": "templates/connections/SnowflakeQuery.ts",
+    "reactTarget": "TanStack Query hook + Snowflake MCP typed API client",
+    "category": "connection",
+    "tags": ["connection", "snowflake", "tanstack-query", "typed", "lcag"]
+  },
+  "st.connections.SnowflakeConnection": {
+    "skill": "skill-connections",
+    "fsdLayer": "shared",
+    "template": "templates/connections/SnowflakeConnection.ts",
+    "reactTarget": "Snowflake REST API typed fetch client (schema from MCP)",
+    "category": "connection",
+    "tags": ["connection", "snowflake", "typed", "sql"]
+  },
+  "st.connections.SQLConnection": {
+    "skill": "skill-connections",
+    "fsdLayer": "shared",
+    "template": "templates/connections/SQLConnection.ts",
+    "reactTarget": "Generic SQL API typed fetch client",
+    "category": "connection",
+    "tags": ["connection", "sql", "typed"]
+  },
+  "st.secrets": {
+    "skill": "skill-connections",
+    "fsdLayer": "shared",
+    "template": "templates/connections/Secrets.ts",
+    "reactTarget": "import.meta.env.VITE_* environment variables",
+    "category": "connection",
+    "tags": ["connection", "secrets", "env-vars"]
+  }
+}

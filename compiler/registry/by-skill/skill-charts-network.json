@@ -1,0 +1,17 @@
+{
+  "skill": "skill-charts-network",
+  "elements": {
+    "st.graphviz_chart": {
+      "fsdLayer": "widgets",
+      "template": "templates/charts/NetworkGraph.tsx",
+      "reactTarget": "react-flow (DAG/graph layout)",
+      "category": "chart",
+      "tags": ["network", "dag", "graph", "react-flow"]
+    }
+  },
+  "sharedContext": {
+    "libraries": ["react-flow"],
+    "dotFormat": "parse DOT language → extract nodes/edges → react-flow node/edge objects",
+    "layout": "dagre layout algorithm for DAG positioning"
+  }
+}

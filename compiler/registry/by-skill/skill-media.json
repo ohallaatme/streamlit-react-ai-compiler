@@ -1,0 +1,46 @@
+{
+  "skill": "skill-media",
+  "elements": {
+    "st.image": {
+      "fsdLayer": "widgets",
+      "template": "templates/media/Image.tsx",
+      "reactTarget": "img with lazy loading + Embla for galleries",
+      "category": "media",
+      "tags": ["media", "image", "lazy", "gallery"]
+    },
+    "st.logo": {
+      "fsdLayer": "shared",
+      "template": "templates/media/Logo.tsx",
+      "reactTarget": "img in app header slot",
+      "category": "media",
+      "tags": ["media", "logo", "brand"]
+    },
+    "st.audio": {
+      "fsdLayer": "widgets",
+      "template": "templates/media/Audio.tsx",
+      "reactTarget": "HTML5 audio with controls",
+      "category": "media",
+      "tags": ["media", "audio", "player"]
+    },
+    "st.video": {
+      "fsdLayer": "widgets",
+      "template": "templates/media/Video.tsx",
+      "reactTarget": "HTML5 video or react-player for URLs",
+      "category": "media",
+      "tags": ["media", "video", "player", "youtube"]
+    },
+    "st.pdf": {
+      "fsdLayer": "widgets",
+      "template": "templates/media/PdfViewer.tsx",
+      "reactTarget": "react-pdf paginated viewer",
+      "category": "media",
+      "tags": ["media", "pdf", "document"]
+    }
+  },
+  "sharedContext": {
+    "lazy": "loading='lazy' on all images",
+    "responsive": "use_container_width=True → className='w-full'",
+    "gallery": "list of images → Embla Carousel",
+    "videoUrl": "YouTube/Vimeo URLs → react-player, local files → HTML5 video"
+  }
+}

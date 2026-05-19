@@ -1,0 +1,13 @@
+{
+  "skill": "skill-data-model",
+  "elements": {},
+  "sharedContext": {
+    "lcag_algorithm": "1. inventory all SQL queries per page 2. union all SELECT column references 3. resolve to finest grain 4. estimate row count via Snowflake MCP 5. score feasibility",
+    "thresholds": {
+      "pass": "<500k rows, <2.5s, <100MB",
+      "warn": "500k-2M, 2.5-5s, 100-300MB",
+      "fail": ">2M, >5s, >300MB"
+    },
+    "output_file": "compiler/orchestrator/data-model-assessment.json"
+  }
+}

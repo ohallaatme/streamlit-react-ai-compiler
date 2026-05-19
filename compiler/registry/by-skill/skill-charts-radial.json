@@ -1,0 +1,14 @@
+{
+  "skill": "skill-charts-radial",
+  "elements": {},
+  "sharedContext": {
+    "visx_imports": [
+      "@visx/shape Pie",
+      "Arc",
+      "@visx/group Group"
+    ],
+    "noAxes": true,
+    "polarCoordinates": true,
+    "routedFrom": "skill-charts-spec when ChartIntent.type is pie|donut|sunburst"
+  }
+}

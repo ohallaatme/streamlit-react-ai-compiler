@@ -1,0 +1,179 @@
+{
+  "skill": "skill-widgets",
+  "elements": {
+    "st.button": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/Button.tsx",
+      "reactTarget": "NextUI Button",
+      "category": "widget",
+      "tags": ["form", "action", "click"]
+    },
+    "st.link_button": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/LinkButton.tsx",
+      "reactTarget": "NextUI Button as anchor / TanStack Router Link",
+      "category": "widget",
+      "tags": ["form", "navigation", "link"]
+    },
+    "st.download_button": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/DownloadButton.tsx",
+      "reactTarget": "NextUI Button + Blob download handler",
+      "category": "widget",
+      "tags": ["form", "download", "blob"]
+    },
+    "st.form_submit_button": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/FormSubmitButton.tsx",
+      "reactTarget": "React Hook Form Button[type=submit]",
+      "category": "widget",
+      "tags": ["form", "submit", "rhf"]
+    },
+    "st.menu_button": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/MenuButton.tsx",
+      "reactTarget": "NextUI Dropdown + Button trigger",
+      "category": "widget",
+      "tags": ["form", "dropdown", "menu"]
+    },
+    "st.checkbox": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/Checkbox.tsx",
+      "reactTarget": "NextUI Checkbox + React Hook Form",
+      "category": "widget",
+      "tags": ["form", "boolean", "controlled", "rhf"]
+    },
+    "st.toggle": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/Toggle.tsx",
+      "reactTarget": "NextUI Switch + React Hook Form",
+      "category": "widget",
+      "tags": ["form", "boolean", "controlled", "rhf"]
+    },
+    "st.radio": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/RadioGroup.tsx",
+      "reactTarget": "NextUI RadioGroup + React Hook Form + React Aria",
+      "category": "widget",
+      "tags": ["form", "single-select", "controlled", "rhf", "a11y"]
+    },
+    "st.selectbox": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/SelectBox.tsx",
+      "reactTarget": "NextUI Select (single) + React Hook Form",
+      "category": "widget",
+      "tags": ["form", "single-select", "dropdown", "rhf"]
+    },
+    "st.multiselect": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/MultiSelect.tsx",
+      "reactTarget": "NextUI Select (multiple) + React Hook Form",
+      "category": "widget",
+      "tags": ["form", "multi-select", "chips", "rhf"]
+    },
+    "st.pills": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/Pills.tsx",
+      "reactTarget": "NextUI ButtonGroup (toggle) multi-select",
+      "category": "widget",
+      "tags": ["form", "multi-select", "pills", "toggle"]
+    },
+    "st.segmented_control": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/SegmentedControl.tsx",
+      "reactTarget": "NextUI Tabs as button-group control",
+      "category": "widget",
+      "tags": ["form", "single-select", "segmented", "tabs"]
+    },
+    "st.feedback": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/FeedbackRating.tsx",
+      "reactTarget": "Custom star/thumbs rating + React Hook Form",
+      "category": "widget",
+      "tags": ["form", "rating", "stars"]
+    },
+    "st.slider": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/Slider.tsx",
+      "reactTarget": "NextUI Slider + React Hook Form",
+      "category": "widget",
+      "tags": ["form", "range", "continuous", "rhf"]
+    },
+    "st.select_slider": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/SelectSlider.tsx",
+      "reactTarget": "NextUI Slider (discrete steps) + React Hook Form",
+      "category": "widget",
+      "tags": ["form", "range", "discrete", "categorical", "rhf"]
+    },
+    "st.text_input": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/TextInput.tsx",
+      "reactTarget": "NextUI Input + React Hook Form + Zod string",
+      "category": "widget",
+      "tags": ["form", "text", "controlled", "rhf", "zod"]
+    },
+    "st.number_input": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/NumberInput.tsx",
+      "reactTarget": "NextUI Input[type=number] + React Hook Form + Zod number",
+      "category": "widget",
+      "tags": ["form", "number", "controlled", "rhf", "zod"]
+    },
+    "st.text_area": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/TextArea.tsx",
+      "reactTarget": "NextUI Textarea + React Hook Form",
+      "category": "widget",
+      "tags": ["form", "multiline", "controlled", "rhf"]
+    },
+    "st.date_input": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/DatePicker.tsx",
+      "reactTarget": "React Aria DatePicker + React Hook Form",
+      "category": "widget",
+      "tags": ["form", "date", "calendar", "rhf", "a11y"]
+    },
+    "st.datetime_input": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/DateTimePicker.tsx",
+      "reactTarget": "React Aria DatePicker + TimeField + React Hook Form",
+      "category": "widget",
+      "tags": ["form", "datetime", "rhf", "a11y"]
+    },
+    "st.time_input": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/TimePicker.tsx",
+      "reactTarget": "React Aria TimeField + React Hook Form",
+      "category": "widget",
+      "tags": ["form", "time", "rhf", "a11y"]
+    },
+    "st.color_picker": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/ColorPicker.tsx",
+      "reactTarget": "react-colorful + NextUI Popover + React Hook Form",
+      "category": "widget",
+      "tags": ["form", "color", "hex", "rhf"]
+    },
+    "st.file_uploader": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/FileUploader.tsx",
+      "reactTarget": "React Dropzone + React Hook Form",
+      "category": "widget",
+      "tags": ["form", "file", "drag-drop", "rhf"]
+    },
+    "st.form": {
+      "fsdLayer": "features",
+      "template": "templates/widgets/FormWrapper.tsx",
+      "reactTarget": "React Hook Form FormProvider wrapper",
+      "category": "widget",
+      "tags": ["form", "container", "rhf", "validation"]
+    }
+  },
+  "sharedContext": {
+    "rhf_pattern": "useController hook for all controlled inputs",
+    "zod_types": "string→z.string(), number→z.number(), date→z.date(), bool→z.boolean()",
+    "aria": "React Aria DatePicker/TimeField for date/time inputs, RadioGroup for radio",
+    "form_wrapper": "st.form → React Hook Form FormProvider wraps all child widgets"
+  }
+}

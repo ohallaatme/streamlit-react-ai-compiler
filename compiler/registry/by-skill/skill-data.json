@@ -1,0 +1,53 @@
+{
+  "skill": "skill-data",
+  "elements": {
+    "st.dataframe": {
+      "fsdLayer": "widgets",
+      "template": "templates/data/Dataframe.tsx",
+      "reactTarget": "TanStack Table + TanStack Virtual (read-only)",
+      "category": "data",
+      "tags": ["table", "virtual-scroll", "sortable", "filterable", "snowflake-data"]
+    },
+    "st.data_editor": {
+      "fsdLayer": "widgets",
+      "template": "templates/data/DataEditor.tsx",
+      "reactTarget": "TanStack Table (editable cells + controlled state)",
+      "category": "data",
+      "tags": ["table", "editable", "mutation"]
+    },
+    "st.column_config": {
+      "fsdLayer": "widgets",
+      "template": null,
+      "reactTarget": "compiler-only: TanStack column def options",
+      "category": "data",
+      "tags": ["compiler-config"]
+    },
+    "st.table": {
+      "fsdLayer": "widgets",
+      "template": "templates/data/StaticTable.tsx",
+      "reactTarget": "TanStack Table (static, no sort/filter)",
+      "category": "data",
+      "tags": ["table", "static"]
+    },
+    "st.metric": {
+      "fsdLayer": "widgets",
+      "template": "templates/data/MetricCard.tsx",
+      "reactTarget": "Custom KPI card + Framer Motion count-up",
+      "category": "data",
+      "tags": ["metric", "kpi", "delta"]
+    },
+    "st.json": {
+      "fsdLayer": "widgets",
+      "template": "templates/data/JsonView.tsx",
+      "reactTarget": "react-json-view (collapsible tree)",
+      "category": "data",
+      "tags": ["json", "tree-view"]
+    }
+  },
+  "sharedContext": {
+    "tanstack_table": "ColumnDef<TData,TValue> array from Streamlit column names + types",
+    "virtual": "useVirtualizer from @tanstack/react-virtual for rows > 100",
+    "editing": "st.data_editor → cell editing via controlled state + onCellEdit callback",
+    "duckdb_note": "All charts on page consume from same MicroCube via useCrossFilter()"
+  }
+}

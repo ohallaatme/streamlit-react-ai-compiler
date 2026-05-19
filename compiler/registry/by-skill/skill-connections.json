@@ -1,0 +1,59 @@
+{
+  "skill": "skill-connections",
+  "elements": {
+    "st.login": {
+      "fsdLayer": "shared",
+      "template": "templates/connections/LoginButton.tsx",
+      "reactTarget": "Snowflake OAuth PKCE redirect + Zustand auth slice",
+      "category": "connection",
+      "tags": ["auth", "oauth", "snowflake"]
+    },
+    "st.logout": {
+      "fsdLayer": "shared",
+      "template": "templates/connections/LogoutButton.tsx",
+      "reactTarget": "Clear Zustand auth + redirect",
+      "category": "connection",
+      "tags": ["auth", "session", "clear"]
+    },
+    "st.user": {
+      "fsdLayer": "shared",
+      "template": "templates/connections/UserInfo.tsx",
+      "reactTarget": "Zustand auth selector → user display",
+      "category": "connection",
+      "tags": ["auth", "user", "session"]
+    },
+    "st.connection": {
+      "fsdLayer": "shared",
+      "template": "templates/connections/SnowflakeQuery.ts",
+      "reactTarget": "TanStack Query hook + Snowflake MCP typed API client",
+      "category": "connection",
+      "tags": ["connection", "snowflake", "tanstack-query", "typed", "lcag"]
+    },
+    "st.connections.SnowflakeConnection": {
+      "fsdLayer": "shared",
+      "template": "templates/connections/SnowflakeConnection.ts",
+      "reactTarget": "Snowflake REST API typed fetch client (schema from MCP)",
+      "category": "connection",
+      "tags": ["connection", "snowflake", "typed", "sql"]
+    },
+    "st.connections.SQLConnection": {
+      "fsdLayer": "shared",
+      "template": "templates/connections/SQLConnection.ts",
+      "reactTarget": "Generic SQL API typed fetch client",
+      "category": "connection",
+      "tags": ["connection", "sql", "typed"]
+    },
+    "st.secrets": {
+      "fsdLayer": "shared",
+      "template": "templates/connections/Secrets.ts",
+      "reactTarget": "import.meta.env.VITE_* environment variables",
+      "category": "connection",
+      "tags": ["connection", "secrets", "env-vars"]
+    }
+  },
+  "sharedContext": {
+    "snowflake_mcp": "call snowflake_describe_table before generating hook → derive TypeScript interface from column names+types",
+    "hook_template": "useQuery<RowType[], Error>({ queryKey: [tableName, filters], queryFn: () => snowflakeQuery<RowType>(sql) })",
+    "lcag_note": "Only generate hooks for LCAG queries validated by skill-data-model; no per-chart queries"
+  }
+}

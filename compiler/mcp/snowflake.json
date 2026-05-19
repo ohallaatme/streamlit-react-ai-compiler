@@ -1,0 +1,50 @@
+{
+  "name": "snowflake",
+  "description": "Snowflake MCP server for schema introspection, LCAG query execution, and table statistics. Used by skill-connections (TypeScript type generation) and skill-data-model (feasibility assessment).",
+  "command": "node",
+  "args": ["compiler/mcp/snowflake-server.js"],
+  "env": {
+    "SNOWFLAKE_ACCOUNT": "${SNOWFLAKE_ACCOUNT}",
+    "SNOWFLAKE_USER": "${SNOWFLAKE_USER}",
+    "SNOWFLAKE_PASSWORD": "${SNOWFLAKE_PASSWORD}",
+    "SNOWFLAKE_WAREHOUSE": "${SNOWFLAKE_WAREHOUSE}",
+    "SNOWFLAKE_DATABASE": "${SNOWFLAKE_DATABASE}",
+    "SNOWFLAKE_SCHEMA": "${SNOWFLAKE_SCHEMA}"
+  },
+  "tools": [
+    {
+      "name": "snowflake_describe_table",
+      "description": "Returns column names and Snowflake data types for a given table. Used by skill-connections to auto-generate TypeScript interfaces. Maps Snowflake types to TypeScript: VARCHAR→string, NUMBER/FLOAT→number, BOOLEAN→boolean, DATE/TIMESTAMP→string (ISO), VARIANT→unknown.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "tableName": { "type": "string", "description": "Fully qualified table name (e.g., MY_DB.MY_SCHEMA.FACT_SALES)" }
+        },
+        "required": ["tableName"]
+      }
+    },
+    {
+      "name": "snowflake_query",
+      "description": "Executes a SQL query and returns rows as JSON array. Used by skill-data-model to estimate row counts and query execution time for LCAG feasibility assessment.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "sql": { "type": "string", "description": "SQL query to execute" },
+          "maxRows": { "type": "number", "description": "Maximum rows to return (default: 10000)" }
+        },
+        "required": ["sql"]
+      }
+    },
+    {
+      "name": "snowflake_list_tables",
+      "description": "Lists all tables in the configured database/schema with row counts and column counts.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "schema": { "type": "string", "description": "Schema name (defaults to configured SNOWFLAKE_SCHEMA)" }
+        }
+      }
+    }
+  ],
+  "setup": "Copy .env.example to .env and populate SNOWFLAKE_* variables. The server is not yet implemented — see compiler/mcp/snowflake-server.js (stub to be created in Phase D or manually)."
+}

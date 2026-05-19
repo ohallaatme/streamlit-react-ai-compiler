@@ -1,0 +1,35 @@
+{
+  "skill": "skill-charts-xy",
+  "elements": {
+    "st.line_chart": {
+      "fsdLayer": "widgets",
+      "template": "templates/charts/LineChart.tsx",
+      "reactTarget": "@visx/xychart LineSeries",
+      "category": "chart",
+      "tags": ["cartesian", "continuous-x", "continuous-y", "multi-series", "visx"]
+    },
+    "st.area_chart": {
+      "fsdLayer": "widgets",
+      "template": "templates/charts/AreaChart.tsx",
+      "reactTarget": "@visx/xychart AreaSeries",
+      "category": "chart",
+      "tags": ["cartesian", "continuous-x", "continuous-y", "gradient-fill", "visx"]
+    }
+  },
+  "sharedContext": {
+    "visx_imports": [
+      "XYChart",
+      "LineSeries",
+      "AreaSeries",
+      "Axis",
+      "Grid",
+      "Tooltip",
+      "Legend",
+      "@visx/responsive ParentSize"
+    ],
+    "scaleType_x": "scaleTime for datetime columns | scaleLinear for numeric (Snowflake MCP informs)",
+    "scaleType_y": "scaleLinear always",
+    "multiSeries": "color param → split data by group key → one Series per group key",
+    "responsive": "wrap in ParentSize from @visx/responsive"
+  }
+}

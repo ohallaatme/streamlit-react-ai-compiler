@@ -1,0 +1,24 @@
+{
+  "skill": "skill-charts-scatter",
+  "elements": {
+    "st.scatter_chart": {
+      "fsdLayer": "widgets",
+      "template": "templates/charts/ScatterPlot.tsx",
+      "reactTarget": "@visx/xychart GlyphSeries",
+      "category": "chart",
+      "tags": ["cartesian", "continuous-x", "continuous-y", "point-size", "visx"]
+    }
+  },
+  "sharedContext": {
+    "visx_imports": [
+      "XYChart",
+      "GlyphSeries",
+      "Axis",
+      "Grid",
+      "Tooltip"
+    ],
+    "scaleType_x": "scaleLinear",
+    "scaleType_y": "scaleLinear",
+    "sizeEncoding": "third column → glyph size via sizeAccessor"
+  }
+}

@@ -1,0 +1,35 @@
+Hello Claude, you are a master software architect and expert on yourself and together, we are going to plan, design, build, implement, and iterate on an agentic workflow that takes a Streamlit webapp in Snowflake and turns it into a React + Fast API WebApp. Essentially, its an AI driven "compiler" that turns a Snowflake streamlit app into a React web app in Snowpark container services.
+
+Streamlit is dashboard oriented and this is a data driven project that I will host in Snowpark container services, so performance is key. Here are the architectural decisions so far: 
+
+1. Zustand for global client side state management, Tanstack for server side caching and state management
+2. Mobile feature slicing design pattern for the code repository, here is the link to the official website for the pattern: https://feature-sliced.design/
+3. Visx for charting 
+4. MagicUI for microbehaviors / modernizing UX
+5. Framer for additional animations / motions to modernize the UI beyond what MagicUI can do
+6. NextUI for hydration and server side rendering performance
+
+Please update to add any libraries you recommend to modernize and add a wow factor to the app. 
+
+The workflow should be optimized for performance and accuracy, using the principle of modularity as one to come up with the best possible workflow that maximizes the context space. I envision this being many sub skills and sub agents that kick off, we just need a good pattern to orchestrate the workflow. 
+
+For example, I know that I have to be able to convert any Streamlit element into a React element, and if its a chart I'll use VISX. All of the elements can be found at the Streamlit API reference here: https://docs.streamlit.io/develop/api-reference. Is it easiest to create a skill for each element, a broader skill for each element type, etc? Its really meant to be a brain like compiler that works at very high accuracy so I am not opposed to doing it for every element but want to know how to do that most efficiently. So picking on one, the line chart, the Python Streamlit code: 
+
+import pandas as pd
+import streamlit as st
+from numpy.random import default_rng as rng
+
+df = pd.DataFrame(
+    {
+        "col1": list(range(20)) * 3,
+        "col2": rng(0).standard_normal(60),
+        "col3": ["a"] * 20 + ["b"] * 20 + ["c"] * 20,
+    }
+)
+
+st.line_chart(df, x="col1", y="col2", color="col3")
+
+
+needs to be converted into performant react code with VISX and the core react architecture in  mind. 
+
+What is your recommended architectural approach? I am especially interested in the agentic orchestration patterns. 

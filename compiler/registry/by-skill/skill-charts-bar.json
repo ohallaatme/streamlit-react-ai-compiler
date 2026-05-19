@@ -1,0 +1,26 @@
+{
+  "skill": "skill-charts-bar",
+  "elements": {
+    "st.bar_chart": {
+      "fsdLayer": "widgets",
+      "template": "templates/charts/BarChart.tsx",
+      "reactTarget": "@visx/xychart BarSeries / BarGroup / BarStack",
+      "category": "chart",
+      "tags": ["cartesian", "categorical-x", "grouped", "stacked", "horizontal", "visx"]
+    }
+  },
+  "sharedContext": {
+    "visx_imports": [
+      "XYChart",
+      "BarSeries",
+      "BarGroup",
+      "BarStack",
+      "Axis",
+      "Grid",
+      "Tooltip"
+    ],
+    "scaleType_x": "scaleBand always (categorical)",
+    "axisOrientation": "vertical=default, swap x/y for horizontal=True",
+    "multiSeries": "grouped=BarGroup, stacked=BarStack, default=single BarSeries"
+  }
+}

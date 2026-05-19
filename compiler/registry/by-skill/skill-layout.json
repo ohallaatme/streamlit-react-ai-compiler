@@ -1,0 +1,99 @@
+{
+  "skill": "skill-layout",
+  "elements": {
+    "st.columns": {
+      "fsdLayer": "widgets",
+      "template": "templates/layout/Columns.tsx",
+      "reactTarget": "CSS Grid / Tailwind grid-cols-N",
+      "category": "layout",
+      "tags": ["layout", "grid", "columns", "responsive"]
+    },
+    "st.tabs": {
+      "fsdLayer": "widgets",
+      "template": "templates/layout/Tabs.tsx",
+      "reactTarget": "NextUI Tabs",
+      "category": "layout",
+      "tags": ["layout", "tabs", "navigation"]
+    },
+    "st.expander": {
+      "fsdLayer": "widgets",
+      "template": "templates/layout/Expander.tsx",
+      "reactTarget": "NextUI Accordion + AutoAnimate",
+      "category": "layout",
+      "tags": ["layout", "accordion", "collapsible"]
+    },
+    "st.sidebar": {
+      "fsdLayer": "widgets",
+      "template": "templates/layout/Sidebar.tsx",
+      "reactTarget": "Fixed sidebar + Zustand open/close state",
+      "category": "layout",
+      "tags": ["layout", "sidebar", "drawer", "responsive"]
+    },
+    "st.container": {
+      "fsdLayer": "widgets",
+      "template": "templates/layout/Container.tsx",
+      "reactTarget": "div wrapper with optional NextUI Card",
+      "category": "layout",
+      "tags": ["layout", "container", "card"]
+    },
+    "st.empty": {
+      "fsdLayer": "widgets",
+      "template": "templates/layout/Empty.tsx",
+      "reactTarget": "div placeholder + conditional render",
+      "category": "layout",
+      "tags": ["layout", "placeholder", "dynamic"]
+    },
+    "st.popover": {
+      "fsdLayer": "widgets",
+      "template": "templates/layout/Popover.tsx",
+      "reactTarget": "NextUI Popover",
+      "category": "layout",
+      "tags": ["layout", "popover", "overlay"]
+    },
+    "st.dialog": {
+      "fsdLayer": "widgets",
+      "template": "templates/layout/Dialog.tsx",
+      "reactTarget": "NextUI Modal",
+      "category": "layout",
+      "tags": ["layout", "modal", "dialog", "overlay"]
+    },
+    "st.space": {
+      "fsdLayer": "widgets",
+      "template": "templates/layout/Space.tsx",
+      "reactTarget": "div with Tailwind height class",
+      "category": "layout",
+      "tags": ["layout", "spacing", "gap"]
+    },
+    "st.navigation": {
+      "fsdLayer": "app",
+      "template": "templates/layout/Navigation.tsx",
+      "reactTarget": "TanStack Router route tree config",
+      "category": "layout",
+      "tags": ["navigation", "router", "multi-page"]
+    },
+    "st.Page": {
+      "fsdLayer": "pages",
+      "template": null,
+      "reactTarget": "compiler-only: TanStack Router route definition",
+      "category": "layout",
+      "tags": ["navigation", "route", "compiler-config"]
+    },
+    "st.page_link": {
+      "fsdLayer": "widgets",
+      "template": "templates/layout/PageLink.tsx",
+      "reactTarget": "TanStack Router Link component",
+      "category": "layout",
+      "tags": ["navigation", "link", "internal"]
+    },
+    "st.switch_page": {
+      "fsdLayer": "features",
+      "template": "templates/layout/SwitchPage.tsx",
+      "reactTarget": "TanStack Router useNavigate hook call",
+      "category": "layout",
+      "tags": ["navigation", "programmatic", "redirect"]
+    }
+  },
+  "sharedContext": {
+    "fsd_note": "st.columns → grid, st.sidebar → FSD widget with Zustand toggle, st.tabs → NextUI Tabs, navigation elements → TanStack Router"
+  }
+}

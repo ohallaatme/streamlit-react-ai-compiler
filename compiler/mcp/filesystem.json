@@ -1,0 +1,33 @@
+{
+  "name": "filesystem",
+  "description": "Filesystem MCP server (@modelcontextprotocol/server-filesystem). Provides read access to project directories for agents that need file inspection without Bash calls. Also enables watching streamlit/ for .py changes.",
+  "command": "npx",
+  "args": ["-y", "@modelcontextprotocol/server-filesystem", "."],
+  "roots": [
+    {
+      "path": "./streamlit",
+      "description": "Streamlit source files (.py) — INPUT to compiler pipeline. Watched for changes to trigger PostToolUse hook."
+    },
+    {
+      "path": "./react-app/src",
+      "description": "Generated React app source — read access for Validator agent (Phase 5) to inspect generated files without Bash."
+    },
+    {
+      "path": "./compiler/registry",
+      "description": "Registry files (by-element.json, by-skill/*.json, templates/) — read access for all agents."
+    },
+    {
+      "path": "./compiler/orchestrator",
+      "description": "Orchestrator state files: conversion-manifest.json, build-plan.json, data-model-assessment.json, validation-report.json, signals/."
+    },
+    {
+      "path": "./compiler/skills",
+      "description": "Skill definition files — read access for converter agents."
+    },
+    {
+      "path": "./compiler/agents",
+      "description": "Agent definition files — read access for orchestrator scripts."
+    }
+  ],
+  "note": "The @modelcontextprotocol/server-filesystem package is installed on-demand via npx. No local install required. The '.' argument gives the server access to the project root."
+}

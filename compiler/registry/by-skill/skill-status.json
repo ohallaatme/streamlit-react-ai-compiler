@@ -1,0 +1,65 @@
+{
+  "skill": "skill-status",
+  "elements": {
+    "st.progress": {
+      "fsdLayer": "widgets",
+      "template": "templates/status/Progress.tsx",
+      "reactTarget": "NextUI Progress bar",
+      "category": "status",
+      "tags": ["status", "progress", "loading"]
+    },
+    "st.spinner": {
+      "fsdLayer": "widgets",
+      "template": "templates/status/Spinner.tsx",
+      "reactTarget": "NextUI Spinner",
+      "category": "status",
+      "tags": ["status", "loading", "async"]
+    },
+    "st.toast": {
+      "fsdLayer": "features",
+      "template": "templates/status/Toast.tsx",
+      "reactTarget": "Sonner toast()",
+      "category": "status",
+      "tags": ["status", "notification", "transient"]
+    },
+    "st.success": {
+      "fsdLayer": "features",
+      "template": "templates/status/Success.tsx",
+      "reactTarget": "Sonner toast.success() or NextUI Alert[success]",
+      "category": "status",
+      "tags": ["status", "success", "feedback"]
+    },
+    "st.info": {
+      "fsdLayer": "features",
+      "template": "templates/status/Info.tsx",
+      "reactTarget": "Sonner toast.info() or NextUI Alert[primary]",
+      "category": "status",
+      "tags": ["status", "info", "feedback"]
+    },
+    "st.warning": {
+      "fsdLayer": "features",
+      "template": "templates/status/Warning.tsx",
+      "reactTarget": "Sonner toast.warning() or NextUI Alert[warning]",
+      "category": "status",
+      "tags": ["status", "warning", "feedback"]
+    },
+    "st.error": {
+      "fsdLayer": "features",
+      "template": "templates/status/Error.tsx",
+      "reactTarget": "Sonner toast.error() or NextUI Alert[danger]",
+      "category": "status",
+      "tags": ["status", "error", "feedback"]
+    },
+    "st.exception": {
+      "fsdLayer": "features",
+      "template": "templates/status/Exception.tsx",
+      "reactTarget": "Formatted error card + React Error Boundary",
+      "category": "status",
+      "tags": ["status", "error", "stack-trace", "debug"]
+    }
+  },
+  "sharedContext": {
+    "transient_vs_persistent": "context-dependent: inside st.form or repeated use → NextUI Alert card; one-time notification → Sonner toast",
+    "autoAnimate": "wrap list-based status updates in useAutoAnimate()"
+  }
+}
